@@ -1,0 +1,6 @@
+﻿-- seed.sql â€” produtos de exemplo para desenvolvimento.
+-- Preenchido na Fatia 1. Slug so aceita minuscula/numero/hifen.
+-- Exemplo:
+-- insert into public.products (slug, title, subtitle, price_cents, status)
+-- values ('introducao-alimentar', 'Introducao Alimentar',
+--         'Ajude seu filho a comer bem', 5000, 'published');
